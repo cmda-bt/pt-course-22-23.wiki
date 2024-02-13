@@ -1,5 +1,5 @@
 ## Concept
-* [Concept and Sketches](https://github.com/cmda-bt/pt-course-21-22/wiki/concept)
+* [Concept and Sketches](https://github.com/cmda-bt/pt-course-22-23/wiki/Concept-and-Sketches)
 * [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
 * [Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
 * [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
